@@ -1,4 +1,4 @@
-
+const path = require("path");
 const express = require("express");
 const cors = require("cors");
 const helmet = require("helmet");
@@ -12,12 +12,22 @@ const appointmentRoutes = require("./routes/appointmentRoutes");
 const doctorRoutes = require("./routes/doctorRoutes");
 const availabilityRoutes = require("./routes/availabilityRoutes");
 
-
-
 const app = express();
 
-// Security headers
-app.use(helmet());
+// Render proxy ke peeche chalta hai (rate limit aur cookies ke liye zaroori)
+app.set("trust proxy", 1);
+
+// Security headers (images https/data allow, warna Cloudinary/QR images block ho sakti hain)
+app.use(
+  helmet({
+    contentSecurityPolicy: {
+      directives: {
+        ...helmet.contentSecurityPolicy.getDefaultDirectives(),
+        "img-src": ["'self'", "data:", "blob:", "https:"],
+      },
+    },
+  })
+);
 
 // CORS
 app.use(
@@ -64,13 +74,24 @@ app.use("/api/appointments", appointmentRoutes);
 app.use("/api/doctors", doctorRoutes);
 app.use("/api/availability", availabilityRoutes);
 
-
-// 404 handler
-app.use((req, res) => {
+// Unknown API routes ke liye 404
+app.use("/api", (req, res) => {
   res.status(404).json({
     success: false,
     message: "API route not found",
   });
+});
+
+// Frontend (React build) serve karo
+const distPath = path.join(__dirname, "..", "frontend", "dist");
+app.use(express.static(distPath));
+
+// React Router ke liye: baaki sab GET requests par index.html
+app.use((req, res, next) => {
+  if (req.method === "GET") {
+    return res.sendFile(path.join(distPath, "index.html"));
+  }
+  next();
 });
 
 // Central error handler

@@ -2,7 +2,8 @@
   min-height: 100vh;
   display: grid;
   grid-template-columns: 1.08fr 0.92fr;
-  background: #ffffff;
+  background: var(--surface);
+  transition: background-color 0.2s ease;
 }
 
 /* LEFT HERITAGE & BRAND PANEL */
@@ -15,6 +16,10 @@
   flex-direction: column;
   position: relative;
   overflow: hidden;
+}
+
+[data-theme="dark"] .login-brand-panel {
+  background: linear-gradient(145deg, #071426 0%, #0b2240 52%, #0d3a68 100%);
 }
 
 .login-brand-panel::before {
@@ -49,7 +54,7 @@
   border-radius: 14px;
   width: fit-content;
   box-shadow: 0 12px 30px rgba(4, 18, 36, 0.28);
-  border-bottom: 3px solid var(--accent-green);
+  border-bottom: 3px solid #129d54;
 }
 
 .login-hospital-logo {
@@ -74,7 +79,7 @@
 .login-meditrack-tag strong {
   font-size: 16px;
   font-weight: 800;
-  color: var(--primary);
+  color: #0b335c;
   letter-spacing: -0.4px;
 }
 
@@ -83,7 +88,7 @@
   font-weight: 700;
   letter-spacing: 0.9px;
   text-transform: uppercase;
-  color: var(--accent-green);
+  color: #129d54;
 }
 
 .brand-message {
@@ -202,20 +207,29 @@
 /* RIGHT FORM PANEL */
 
 .login-form-panel {
+  position: relative;
   display: grid;
   place-items: center;
-  padding: 40px;
-  background: var(--surface-subtle);
+  padding: 64px 40px 40px;
+  background: var(--background);
+  transition: background-color 0.2s ease;
+}
+
+.login-theme-corner {
+  position: absolute;
+  top: 22px;
+  right: 26px;
 }
 
 .login-form-container {
   width: 100%;
   max-width: 430px;
-  background: #ffffff;
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 18px;
   padding: 36px 34px;
-  box-shadow: 0 12px 32px rgba(11, 51, 92, 0.06);
+  box-shadow: var(--shadow-hover);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .form-welcome {
@@ -236,7 +250,7 @@
 .form-welcome h2 {
   font-size: 26px;
   font-weight: 700;
-  color: var(--primary);
+  color: var(--heading-color);
   margin: 10px 0 8px;
   letter-spacing: -0.6px;
 }
@@ -268,13 +282,13 @@
   padding: 13px 14px;
   border-radius: 10px;
   color: var(--text-secondary);
-  transition: border-color 0.16s, box-shadow 0.16s, background 0.16s;
+  transition: border-color 0.16s, box-shadow 0.16s, background-color 0.16s;
 }
 
 .login-input:focus-within {
   border-color: var(--primary-mid);
-  box-shadow: 0 0 0 3px rgba(14, 86, 158, 0.11);
-  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59, 142, 232, 0.15);
+  background: var(--surface);
 }
 
 .login-input input {
@@ -285,6 +299,10 @@
   background: transparent;
   font-size: 13.5px;
   color: var(--text-primary);
+}
+
+.login-input input::placeholder {
+  color: var(--text-muted);
 }
 
 .password-toggle {
@@ -299,7 +317,7 @@
   padding: 14px;
   border: none;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--primary-mid) 0%, var(--primary) 100%);
+  background: linear-gradient(135deg, var(--primary-mid) 0%, #0b335c 100%);
   color: white;
   font-size: 14px;
   font-weight: 600;
@@ -309,7 +327,7 @@
 }
 
 .login-submit:hover:not(:disabled) {
-  box-shadow: 0 6px 18px rgba(14, 86, 158, 0.32);
+  box-shadow: 0 6px 18px rgba(14, 86, 158, 0.34);
 }
 
 .login-submit:disabled {
@@ -339,7 +357,8 @@
   place-items: center;
   font-size: 14px;
   font-weight: 600;
-  color: var(--primary-mid);
+  color: var(--link-color);
+  background: var(--background);
 }
 
 .unauthorized-page {
@@ -374,7 +393,7 @@
 
 .unauthorized-page h1 {
   font-size: 25px;
-  color: var(--primary);
+  color: var(--heading-color);
 }
 
 .unauthorized-page p {
@@ -396,7 +415,7 @@
   }
 
   .login-form-panel {
-    padding: 32px 20px;
+    padding: 68px 20px 36px;
   }
 }
 

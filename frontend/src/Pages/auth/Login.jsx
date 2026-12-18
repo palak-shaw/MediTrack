@@ -11,6 +11,7 @@ import {
 import { toast } from "sonner";
 
 import { useAuth } from "../../context/AuthContext";
+import ThemeToggle from "../../components/common/ThemeToggle";
 import patelLogo from "../../assets/logo/patel-hospital-logo.png";
 import "../../styles/auth.css";
 
@@ -137,6 +138,10 @@ function Login() {
       </div>
 
       <div className="login-form-panel">
+        <div className="login-theme-corner">
+          <ThemeToggle />
+        </div>
+
         <div className="login-form-container">
           <div className="form-welcome">
             <span>Authorized Portal</span>

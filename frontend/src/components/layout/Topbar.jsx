@@ -3,6 +3,7 @@ import { Search, Menu, LogOut } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "sonner";
 import { useAuth } from "../../context/AuthContext";
+import ThemeToggle from "../common/ThemeToggle";
 
 function Topbar({ onMenuClick }) {
   const { user, logout } = useAuth();
@@ -68,6 +69,8 @@ function Topbar({ onMenuClick }) {
           <span className="topbar-location-dot" />
           <span>Patel Hospital · Jalandhar</span>
         </div>
+
+        <ThemeToggle />
 
         <div className="profile">
           <div className="avatar">

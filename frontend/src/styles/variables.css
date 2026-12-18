@@ -1,24 +1,32 @@
-:root {
-  /* Patel Hospital Brand Palette */
+:root,
+[data-theme="light"] {
+  /* Patel Hospital Brand Palette — Day Theme */
   --primary: #0b335c;
   --primary-mid: #0e569e;
   --primary-light: #0e569e;
   --primary-hover: #0a437c;
   --secondary: #eaf2fa;
+  --secondary-hover: #dceaf7;
 
   --accent-green: #129d54;
   --accent-green-hover: #0e8245;
   --accent-green-bg: #e8f7ef;
+  --accent-green-text: #0e7a41;
+  --accent-green-border: #c5ebd6;
 
   /* Surfaces & Canvas */
   --background: #f4f7fb;
   --surface: #ffffff;
   --surface-subtle: #f8fafd;
+  --surface-hover: #f9fbfe;
+  --topbar-bg: rgba(255, 255, 255, 0.94);
 
   /* Typography */
   --text-primary: #13253a;
   --text-secondary: #5f7086;
   --text-muted: #8a99ad;
+  --heading-color: #0b335c;
+  --link-color: #0e569e;
 
   --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
   --font-serif: "Cormorant Garamond", Georgia, serif;
@@ -26,6 +34,7 @@
   /* Borders */
   --border: #e4eaf2;
   --border-strong: #cfd9e6;
+  --border-hover: #b4c2d4;
 
   /* Semantic States */
   --success: #129d54;
@@ -34,8 +43,25 @@
   --warning-bg: #fff5e5;
   --danger: #d94848;
   --danger-bg: #fff1f1;
+  --danger-border: #f0c5c5;
   --info: #0e569e;
   --info-bg: #eaf2fa;
+
+  /* Stat Icon Tints */
+  --stat-blue-bg: #eaf2fa;
+  --stat-blue-fg: #0e569e;
+  --stat-green-bg: #e8f7ef;
+  --stat-green-fg: #129d54;
+  --stat-orange-bg: #fff5e5;
+  --stat-orange-fg: #c57f17;
+  --stat-navy-bg: #eaf0f7;
+  --stat-navy-fg: #0b335c;
+  --stat-red-bg: #fff1f1;
+  --stat-red-fg: #d94848;
+
+  /* Badges */
+  --badge-neutral-bg: #f0f3f7;
+  --badge-neutral-fg: #526071;
 
   /* Layout Dimensions */
   --sidebar-width: 262px;
@@ -47,4 +73,70 @@
   /* Layered Elevations */
   --shadow: 0 1px 3px rgba(11, 51, 92, 0.04), 0 6px 20px rgba(11, 51, 92, 0.04);
   --shadow-hover: 0 4px 12px rgba(11, 51, 92, 0.07), 0 12px 28px rgba(14, 86, 158, 0.07);
+}
+
+[data-theme="dark"] {
+  /* Patel Hospital Brand Palette — Night Theme */
+  --primary: #0a2442;
+  --primary-mid: #3b8ee8;
+  --primary-light: #3b8ee8;
+  --primary-hover: #2d7cd4;
+  --secondary: rgba(59, 142, 232, 0.16);
+  --secondary-hover: rgba(59, 142, 232, 0.25);
+
+  --accent-green: #22c574;
+  --accent-green-hover: #1bb367;
+  --accent-green-bg: rgba(34, 197, 116, 0.14);
+  --accent-green-text: #6ee7ab;
+  --accent-green-border: rgba(34, 197, 116, 0.28);
+
+  /* Surfaces & Canvas */
+  --background: #0b1220;
+  --surface: #111b2e;
+  --surface-subtle: #162238;
+  --surface-hover: #1b2a44;
+  --topbar-bg: rgba(17, 27, 46, 0.92);
+
+  /* Typography */
+  --text-primary: #eaf1f8;
+  --text-secondary: #9eb0c7;
+  --text-muted: #7689a3;
+  --heading-color: #f0f6fc;
+  --link-color: #63b0ff;
+
+  /* Borders */
+  --border: #22324d;
+  --border-strong: #2f4366;
+  --border-hover: #415b86;
+
+  /* Semantic States */
+  --success: #34d389;
+  --success-bg: rgba(34, 197, 116, 0.15);
+  --warning: #f5b942;
+  --warning-bg: rgba(245, 185, 66, 0.15);
+  --danger: #f87171;
+  --danger-bg: rgba(248, 113, 113, 0.15);
+  --danger-border: rgba(248, 113, 113, 0.34);
+  --info: #63b0ff;
+  --info-bg: rgba(59, 142, 232, 0.16);
+
+  /* Stat Icon Tints */
+  --stat-blue-bg: rgba(59, 142, 232, 0.16);
+  --stat-blue-fg: #63b0ff;
+  --stat-green-bg: rgba(34, 197, 116, 0.16);
+  --stat-green-fg: #34d389;
+  --stat-orange-bg: rgba(245, 185, 66, 0.16);
+  --stat-orange-fg: #f5b942;
+  --stat-navy-bg: rgba(148, 163, 184, 0.16);
+  --stat-navy-fg: #cbd5e1;
+  --stat-red-bg: rgba(248, 113, 113, 0.16);
+  --stat-red-fg: #f87171;
+
+  /* Badges */
+  --badge-neutral-bg: rgba(148, 163, 184, 0.16);
+  --badge-neutral-fg: #cbd5e1;
+
+  /* Layered Elevations */
+  --shadow: 0 2px 6px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.24);
+  --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.38), 0 12px 30px rgba(0, 0, 0, 0.3);
 }

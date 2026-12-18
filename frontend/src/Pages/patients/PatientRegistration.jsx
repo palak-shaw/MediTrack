@@ -86,7 +86,7 @@ export default function PatientRegistration() {
                 className="registered-print-logo"
               />
               <div>
-                <strong style={{ fontSize: "13px", color: "var(--primary)", display: "block" }}>
+                <strong style={{ fontSize: "13px", color: "var(--heading-color)", display: "block" }}>
                   MediTrack Patient Pass
                 </strong>
                 <span style={{ fontSize: "11px", color: "var(--text-secondary)" }}>

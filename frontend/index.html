@@ -12,6 +12,23 @@
       rel="stylesheet"
     />
 
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("meditrack_theme");
+          var theme =
+            saved === "light" || saved === "dark"
+              ? saved
+              : window.matchMedia &&
+                  window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
+    </script>
+
     <meta
       name="description"
       content="MediTrack — Smart Hospital Management Platform for Patel Hospital, Civil Lines, Jalandhar (Estd. 1974)."

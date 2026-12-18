@@ -1,0 +1,111 @@
+.registered-success {
+  background: var(--surface);
+  border: 1px solid #b5e4c9;
+  border-top: 4px solid var(--accent-green);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow);
+}
+
+.registered-print-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.registered-print-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.registered-success h2 {
+  color: var(--accent-green);
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.registered-success p {
+  font-size: 13.5px;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.registered-success-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.patient-qr-image {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: white;
+}
+
+.qr-scanner-section {
+  width: 100%;
+}
+
+#meditrack-qr-reader,
+#patient-qr-reader {
+  max-width: 460px;
+  margin-top: 16px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.qr-error {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 13px;
+}
+
+.qr-empty-state {
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  color: var(--text-secondary);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .registered-success,
+  .registered-success * {
+    visibility: visible;
+  }
+
+  .registered-success {
+    position: absolute;
+    inset: 0;
+    border: none;
+    box-shadow: none;
+  }
+
+  .registered-success button {
+    display: none;
+  }
+}

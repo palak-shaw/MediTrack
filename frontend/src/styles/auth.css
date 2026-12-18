@@ -1,0 +1,419 @@
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  background: #ffffff;
+}
+
+/* LEFT HERITAGE & BRAND PANEL */
+
+.login-brand-panel {
+  background: linear-gradient(145deg, #082748 0%, #0b396b 48%, #0e569e 100%);
+  color: white;
+  padding: 44px 56px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-brand-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.login-brand-panel::after {
+  content: "";
+  position: absolute;
+  right: -110px;
+  bottom: -110px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(18, 157, 84, 0.28) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.login-brand-card {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  background: #ffffff;
+  padding: 14px 20px;
+  border-radius: 14px;
+  width: fit-content;
+  box-shadow: 0 12px 30px rgba(4, 18, 36, 0.28);
+  border-bottom: 3px solid var(--accent-green);
+}
+
+.login-hospital-logo {
+  height: 54px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.login-meditrack-divider {
+  width: 1px;
+  height: 38px;
+  background: #dce5f0;
+}
+
+.login-meditrack-tag {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.login-meditrack-tag strong {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: -0.4px;
+}
+
+.login-meditrack-tag span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--accent-green);
+}
+
+.brand-message {
+  margin: auto 0;
+  max-width: 500px;
+  position: relative;
+  z-index: 1;
+  padding: 36px 0;
+}
+
+.brand-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  color: #a9f0c9;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.brand-message h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(38px, 4.2vw, 54px);
+  font-weight: 700;
+  line-height: 1.12;
+  margin: 22px 0 18px;
+  letter-spacing: -0.5px;
+}
+
+.brand-message p {
+  color: #d0e0f0;
+  font-size: 14.5px;
+  line-height: 1.8;
+  max-width: 430px;
+}
+
+.brand-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.brand-pillar {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 11px;
+  padding: 13px 14px;
+}
+
+.brand-pillar strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 3px;
+}
+
+.brand-pillar span {
+  font-size: 11.5px;
+  color: #b7cde4;
+}
+
+.hospital-identity {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  flex-wrap: wrap;
+}
+
+.hospital-identity-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hospital-identity strong {
+  display: block;
+  font-size: 13.5px;
+}
+
+.hospital-identity span {
+  display: block;
+  font-size: 11.5px;
+  color: #bed2e7;
+}
+
+.hospital-motto-pill {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 16px;
+  color: #a9f0c9;
+  letter-spacing: 0.3px;
+}
+
+.login-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  color: #9eb8d2;
+  font-size: 11px;
+  gap: 10px;
+}
+
+/* RIGHT FORM PANEL */
+
+.login-form-panel {
+  display: grid;
+  place-items: center;
+  padding: 40px;
+  background: var(--surface-subtle);
+}
+
+.login-form-container {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 36px 34px;
+  box-shadow: 0 12px 32px rgba(11, 51, 92, 0.06);
+}
+
+.form-welcome {
+  margin-bottom: 28px;
+}
+
+.form-welcome > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--accent-green);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.form-welcome h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 10px 0 8px;
+  letter-spacing: -0.6px;
+}
+
+.form-welcome p {
+  color: var(--text-secondary);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.login-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-subtle);
+  padding: 13px 14px;
+  border-radius: 10px;
+  color: var(--text-secondary);
+  transition: border-color 0.16s, box-shadow 0.16s, background 0.16s;
+}
+
+.login-input:focus-within {
+  border-color: var(--primary-mid);
+  box-shadow: 0 0 0 3px rgba(14, 86, 158, 0.11);
+  background: #ffffff;
+}
+
+.login-input input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13.5px;
+  color: var(--text-primary);
+}
+
+.password-toggle {
+  display: flex;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.login-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--primary-mid) 0%, var(--primary) 100%);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+  box-shadow: 0 4px 14px rgba(14, 86, 158, 0.25);
+  transition: opacity 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+
+.login-submit:hover:not(:disabled) {
+  box-shadow: 0 6px 18px rgba(14, 86, 158, 0.32);
+}
+
+.login-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.security-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 11.5px;
+}
+
+.security-note svg {
+  color: var(--accent-green);
+}
+
+.auth-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary-mid);
+}
+
+.unauthorized-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  padding: 25px;
+  background: var(--background);
+}
+
+.unauthorized-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 40px 36px;
+  max-width: 440px;
+  width: 100%;
+  box-shadow: var(--shadow-hover);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.unauthorized-page svg {
+  color: var(--danger);
+}
+
+.unauthorized-page h1 {
+  font-size: 25px;
+  color: var(--primary);
+}
+
+.unauthorized-page p {
+  color: var(--text-secondary);
+  font-size: 13.5px;
+}
+
+@media (max-width: 960px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-brand-panel {
+    padding: 32px 26px;
+  }
+
+  .brand-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .login-form-panel {
+    padding: 32px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-brand-card {
+    flex-wrap: wrap;
+  }
+
+  .login-meditrack-divider {
+    display: none;
+  }
+
+  .login-form-container {
+    padding: 28px 22px;
+  }
+
+  .login-footer {
+    flex-direction: column;
+  }
+}

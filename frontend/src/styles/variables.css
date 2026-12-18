@@ -1,0 +1,50 @@
+:root {
+  /* Patel Hospital Brand Palette */
+  --primary: #0b335c;
+  --primary-mid: #0e569e;
+  --primary-light: #0e569e;
+  --primary-hover: #0a437c;
+  --secondary: #eaf2fa;
+
+  --accent-green: #129d54;
+  --accent-green-hover: #0e8245;
+  --accent-green-bg: #e8f7ef;
+
+  /* Surfaces & Canvas */
+  --background: #f4f7fb;
+  --surface: #ffffff;
+  --surface-subtle: #f8fafd;
+
+  /* Typography */
+  --text-primary: #13253a;
+  --text-secondary: #5f7086;
+  --text-muted: #8a99ad;
+
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+
+  /* Borders */
+  --border: #e4eaf2;
+  --border-strong: #cfd9e6;
+
+  /* Semantic States */
+  --success: #129d54;
+  --success-bg: #e8f7ef;
+  --warning: #b7791f;
+  --warning-bg: #fff5e5;
+  --danger: #d94848;
+  --danger-bg: #fff1f1;
+  --info: #0e569e;
+  --info-bg: #eaf2fa;
+
+  /* Layout Dimensions */
+  --sidebar-width: 262px;
+  --topbar-height: 72px;
+
+  --radius: 14px;
+  --radius-sm: 9px;
+
+  /* Layered Elevations */
+  --shadow: 0 1px 3px rgba(11, 51, 92, 0.04), 0 6px 20px rgba(11, 51, 92, 0.04);
+  --shadow-hover: 0 4px 12px rgba(11, 51, 92, 0.07), 0 12px 28px rgba(14, 86, 158, 0.07);
+}

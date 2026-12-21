@@ -43,9 +43,11 @@ app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
 
 // Logging
-if (process.env.NODE_ENV === "development") {
-  app.use(morgan("dev"));
-}
+// if (process.env.NODE_ENV === "development") {
+//   app.use(morgan("dev"));
+// }
+// Logging
+app.use(morgan(process.env.NODE_ENV === "production" ? "combined" : "dev"));
 
 // General API rate limit
 app.use(
